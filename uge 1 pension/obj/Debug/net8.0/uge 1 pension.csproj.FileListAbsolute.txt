@@ -1,0 +1,14 @@
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.AssemblyInfoInputs.cache
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.AssemblyInfo.cs
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.csproj.CoreCompileInputs.cache
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\bin\Debug\net8.0\uge 1 pension.exe
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\bin\Debug\net8.0\uge 1 pension.deps.json
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\bin\Debug\net8.0\uge 1 pension.runtimeconfig.json
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\bin\Debug\net8.0\uge 1 pension.dll
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\bin\Debug\net8.0\uge 1 pension.pdb
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.dll
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\refint\uge 1 pension.dll
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.pdb
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\uge 1 pension.genruntimeconfig.cache
+C:\Users\tanus\prog_class\uge 1 pension\uge 1 pension\uge 1 pension\obj\Debug\net8.0\ref\uge 1 pension.dll
